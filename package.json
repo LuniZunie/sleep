@@ -1,0 +1,52 @@
+{
+    "name": "@lunizunie/sleep",
+    "version": "1.0.0",
+    "description": "A promise-based sleep function with timing correction and abort support.",
+    "keywords": [
+        "sleep",
+        "delay",
+        "timer",
+        "promise",
+        "abort"
+    ],
+    "homepage": "https://github.com/LuniZunie/sleep#readme",
+    "bugs": "https://github.com/LuniZunie/sleep/issues",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/LuniZunie/sleep.git"
+    },
+    "license": "MIT",
+    "author": "LuniZunie",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "exports": {
+        ".": {
+            "import": {
+                "types": "./index.d.mts",
+                "default": "./index.mjs"
+            },
+            "require": {
+                "types": "./index.d.cts",
+                "default": "./index.js"
+            }
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "index.js",
+        "index.mjs",
+        "index.d.ts",
+        "index.d.cts",
+        "index.d.mts"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=16"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "node --test"
+    }
+}
